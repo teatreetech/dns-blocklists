@@ -1,0 +1,23 @@
+# Social media blocklist (hosts format). Entries block the domain and all subdomains.
+0.0.0.0 facebook.com
+0.0.0.0 fb.com
+0.0.0.0 fbcdn.net
+0.0.0.0 instagram.com
+0.0.0.0 cdninstagram.com
+0.0.0.0 tiktok.com
+0.0.0.0 tiktokcdn.com
+0.0.0.0 tiktokv.com
+0.0.0.0 x.com
+0.0.0.0 twitter.com
+0.0.0.0 twimg.com
+# t.co is the Twitter/X link shortener; blocking it breaks t.co links in messages and email.
+0.0.0.0 t.co
+0.0.0.0 reddit.com
+0.0.0.0 redd.it
+0.0.0.0 redditmedia.com
+0.0.0.0 redditstatic.com
+0.0.0.0 snapchat.com
+0.0.0.0 pinterest.com
+0.0.0.0 pinimg.com
+0.0.0.0 linkedin.com
+0.0.0.0 licdn.com

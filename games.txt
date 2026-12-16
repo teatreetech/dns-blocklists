@@ -1,0 +1,18 @@
+# Casual/browser game sites blocklist (hosts format). Entries block the domain and all subdomains.
+0.0.0.0 poki.com
+0.0.0.0 crazygames.com
+0.0.0.0 coolmathgames.com
+0.0.0.0 coolmath.com
+0.0.0.0 y8.com
+0.0.0.0 agame.com
+0.0.0.0 miniclip.com
+0.0.0.0 addictinggames.com
+0.0.0.0 kongregate.com
+0.0.0.0 armorgames.com
+0.0.0.0 nitrome.com
+0.0.0.0 silvergames.com
+0.0.0.0 twoplayergames.org
+0.0.0.0 gogy.com
+0.0.0.0 friv.com
+0.0.0.0 roblox.com
+0.0.0.0 rbxcdn.com
